@@ -52,6 +52,4 @@ Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di seki
 
 ---
 
-## Hak Cipta & Lisensi
-
 Copyright (c) 2026 **helloebi**. All Rights Reserved.
