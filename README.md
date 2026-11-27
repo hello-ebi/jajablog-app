@@ -1,4 +1,6 @@
-![Jajablog Splash](assets/jajablogSplashLogo.png)
+<p align="center">
+  <img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
+</p>
 
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
 Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
