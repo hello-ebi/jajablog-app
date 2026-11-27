@@ -6,12 +6,11 @@
 Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
 Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)** | Ukuran APK: **4.63 MB**
 
----
 
 ## Kenalan Singkat dengan Jajablog
 
 Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu kamu nahan impuls jajan, lacak kurir di peta jalan asli, dan catat berapa banyak uang yang berhasil kamu hemat.
----
+
 
 ## Fitur Utama
 
@@ -28,7 +27,6 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 6. **Keamanan Akun & Privasi**
    Pendaftaran, pemulihan sandi, dan pergantian email dilindungi verifikasi OTP 6 digit via email. Tersedia juga fitur Hapus Akun Permanen langsung dari halaman profil.
 
----
 
 ## Cara Instal di HP Android
 
@@ -40,13 +38,9 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
----
-
 ## Area Kamu Masih Kosong?
 
 Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di sekitar lokasi kamu, langsung chat aja ke IG **@penantang.hilang**.
-
---
 
 ## Izin Aplikasi yang Dipakai
 
