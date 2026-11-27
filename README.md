@@ -1,3 +1,5 @@
+![Jajablog Splash](assets/jajablogSplashLogo.png)
+
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
 Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
 Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)** | Ukuran APK: **4.63 MB**
