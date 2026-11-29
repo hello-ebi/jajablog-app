@@ -4,8 +4,6 @@
 
 <img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
 
-# JajaBlog App
-
 [![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Status](https://img.shields.io/badge/status-released-brightgreen?style=flat-square)
@@ -21,7 +19,7 @@ Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)
 Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu kamu nahan impuls jajan, lacak kurir di peta jalan asli, dan catat berapa banyak uang yang berhasil kamu hemat.
 
 ## Fitur Utama
-
+</div>
 1. **Eksplorasi Restoran Berbasis GPS Nyata**
    Menampilkan daftar restoran di sekitar titik lokasimu (radius 1 sampai 15 km) lengkap dengan estimasi ongkir dan waktu masak per menu.
 2. **Pelacakan Rute Jalan Asli (Real-Time)**
@@ -35,14 +33,15 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 6. **Keamanan Akun & Privasi**
    Pendaftaran, pemulihan sandi, dan pergantian email dilindungi verifikasi OTP 6 digit via email. Tersedia juga fitur Hapus Akun Permanen langsung dari halaman profil.
 
+<div align="center">
 ## Cara Instal di HP Android
-
+<div>
 1. Buka halaman **[Releases](https://github.com/hello-ebi/jajablog-app/releases/latest)** di repository ini.
 2. Unduh file `jajablog-app-v1.0.0.apk`.
 3. Buka file APK dari File Manager HP kamu.
 4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
 5. Ketuk **Install**, lalu buka aplikasi **Jajablog**.
-
+<div align= center>
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
 ## Area Kamu Masih Kosong?
@@ -50,13 +49,13 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di sekitar lokasi kamu, langsung chat aja ke IG **@penantang.hilang**.
 
 ## Izin Aplikasi yang Dipakai
-
+<div>
 - **Lokasi (GPS)**: Hanya digunakan saat aplikasi aktif untuk mencari restoran di sekitarmu dan menentukan titik antar simulasi. Tidak melacak lokasi diam-diam di latar belakang.
 - **Notifikasi**: Untuk mengirim kabar status pesanan, balasan chat kurir, dan informasi promo.
 - **Penyimpanan / Galeri (Opsional)**: Hanya diminta jika kamu ingin mengganti foto profil.
 
 ---
-
+<div align= center>
 Copyright (c) 2026 **helloebi**. All Rights Reserved.
 
 </div>
