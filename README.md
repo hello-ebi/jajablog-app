@@ -44,11 +44,15 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 
 </div>
 
-1. Buka halaman **[Releases](https://github.com/hello-ebi/jajablog-app/releases/latest)** di repository ini.
+1. Buka halaman klik tombol Download APK di bawah
 2. Unduh file `jajablog-app-v1.0.0.apk`.
 3. Buka file APK dari File Manager HP kamu.
 4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
 5. Ketuk **Install**, lalu buka aplikasi **Jajablog**.
+
+
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.0)
+
 
 <div align="center">
 
@@ -66,8 +70,6 @@ Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di seki
 - **Notifikasi**: Untuk mengirim kabar status pesanan, balasan chat kurir, dan informasi promo.
 - **Penyimpanan / Galeri (Opsional)**: Hanya diminta jika kamu ingin mengganti foto profil.
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.0)
-
 ---
 
 <div align="center">
@@ -83,6 +85,8 @@ Suka sama Jajablog atau mau ikuti update proyek lainnya?
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/febrian-eka-putra)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/penantang.hilang)
 [![Saweria](https://img.shields.io/badge/Traktir_di_Saweria-FAAD14?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://saweria.co/helloebi)
+<br>
+[![Website](https://img.shields.io/badge/helloebi.web.id-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://helloebi.web.id)
 
 </div>
 
