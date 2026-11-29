@@ -1,27 +1,24 @@
-#Jajablog: Aplikasi simulasi pesan antar makanan
+<div align="center">
 
-<p align="center">
-  <img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
-</p>
+# Jajablog: Aplikasi simulasi pesan antar makanan
+
+<img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
 
 # JajaBlog App
 
 [![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Status](https://img.shields.io/badge/status-released-brightgreen?style=flat-square)
-[![License](https://img.shields.io/github/license/hello-ebi/jajablog-app?style=flat-square)](LICENSE)
-
-#Jajablog: Aplikasi simulasi pesan antar makanan
 
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
-Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
-Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)** | Ukuran APK: **4.63 MB**
 
+Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
+
+Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)** | Ukuran APK: **4.63 MB**
 
 ## Kenalan Singkat dengan Jajablog
 
 Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu kamu nahan impuls jajan, lacak kurir di peta jalan asli, dan catat berapa banyak uang yang berhasil kamu hemat.
-
 
 ## Fitur Utama
 
@@ -37,7 +34,6 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
    Pantau total pengeluaran simulasi yang berhasil kamu tahan tiap bulan lewat grafik batang, lalu beri rating 1 sampai 5 bintang untuk restoran maupun driver setelah pesanan selesai.
 6. **Keamanan Akun & Privasi**
    Pendaftaran, pemulihan sandi, dan pergantian email dilindungi verifikasi OTP 6 digit via email. Tersedia juga fitur Hapus Akun Permanen langsung dari halaman profil.
-
 
 ## Cara Instal di HP Android
 
@@ -62,3 +58,5 @@ Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di seki
 ---
 
 Copyright (c) 2026 **helloebi**. All Rights Reserved.
+
+</div>
