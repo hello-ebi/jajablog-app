@@ -1,6 +1,17 @@
+#Jajablog: Aplikasi simulasi pesan antar makanan
+
 <p align="center">
   <img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
 </p>
+
+# JajaBlog App
+
+[![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
+![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/status-released-brightgreen?style=flat-square)
+[![License](https://img.shields.io/github/license/hello-ebi/jajablog-app?style=flat-square)](LICENSE)
+
+#Jajablog: Aplikasi simulasi pesan antar makanan
 
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
 Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
