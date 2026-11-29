@@ -86,7 +86,7 @@ Suka sama Jajablog atau mau ikuti update proyek lainnya?
 </div>
 
 ---
-<div align="center>
+<div align="center">
 
 Copyright (c) 2026 **helloebi**. All Rights Reserved.
 
