@@ -44,7 +44,7 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 
 </div>
 
-1. Buka halaman klik tombol Download APK di bawah
+1. Klik tombol Download APK di bawah
 2. Unduh file `jajablog-app-v1.0.0.apk`.
 3. Buka file APK dari File Manager HP kamu.
 4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
