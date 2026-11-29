@@ -50,13 +50,9 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
 5. Ketuk **Install**, lalu buka aplikasi **Jajablog**.
 
-<div align="center>
+<div align="center">
 
 [![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.0)
-
-</div>
-
-<div align="center">
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
