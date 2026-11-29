@@ -7,8 +7,9 @@
 [![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
 ![Platform](https://img.shields.io/badge/Android-8.0%2B%20(Oreo)-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![APK Size](https://img.shields.io/badge/APK%20Size-4.63%20MB-blue?style=flat-square)
-![Author](https://img.shields.io/badge/Author-helloebi-black?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Released-brightgreen?style=flat-square)
+![Author](https://img.shields.io/badge/Author-helloebi-black?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/stargazers)
 
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
 
