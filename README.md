@@ -5,14 +5,14 @@
 <img src="assets/jajablogSplashLogo.png" alt="Jajablog Splash" width="420" />
 
 [![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Status](https://img.shields.io/badge/status-released-brightgreen?style=flat-square)
+![Platform](https://img.shields.io/badge/Android-8.0%2B%20(Oreo)-3DDC84?style=flat-square&logo=android&logoColor=white)
+![APK Size](https://img.shields.io/badge/APK%20Size-4.63%20MB-blue?style=flat-square)
+![Author](https://img.shields.io/badge/Author-helloebi-black?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Released-brightgreen?style=flat-square)
 
 ## Nikmatin serunya pesan makan tanpa bikin dompet boncos
 
 Pernah gak sih tengah malam tiba-tiba jempol gatel pengen buka aplikasi pesan makanan padahal sebenernya gak laper? Jajablog dibuat oleh helloebi supaya kamu tetap bisa merasakan serunya pilih menu, atur topping, checkout pakai Jajablog Pay, dan memantau kurir di peta jalan asli tanpa memotong saldo rekeningmu.
-
-Dibuat oleh **helloebi** | Versi Rilis: `v1.0.0` | Minimum Android: **8.0 (Oreo)** | Ukuran APK: **4.63 MB**
 
 ## Kenalan Singkat dengan Jajablog
 
