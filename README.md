@@ -66,9 +66,27 @@ Kalau di area kamu belum ada restonya atau pengen nambahin fake restoran di seki
 - **Notifikasi**: Untuk mengirim kabar status pesanan, balasan chat kurir, dan informasi promo.
 - **Penyimpanan / Galeri (Opsional)**: Hanya diminta jika kamu ingin mengganti foto profil.
 
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.0)
+
 ---
 
 <div align="center">
+
+---
+
+<div align="center">
+
+## Dukung & Terhubung
+
+Suka sama Jajablog atau mau ikuti update proyek lainnya?
+
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/febrian-eka-putra)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/penantang.hilang)
+[![Saweria](https://img.shields.io/badge/Traktir_di_Saweria-FAAD14?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://saweria.co/helloebi)
+
+</div>
+
+---
 
 Copyright (c) 2026 **helloebi**. All Rights Reserved.
 
