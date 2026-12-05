@@ -69,7 +69,7 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 
 ## Ngobrol Langsung Sama 6 Karakter Driver Unik
 
-Bukan chat bot kaku yang jawabannya gitu-gitu aja. Di Jajablog, tiap pesanan bakal diantar oleh kurir dengan **sifat, kecepatan motor, dan jeda balas chat yang berbeda** karena mereka beneran lagi bawa motor di jalan:
+Di Jajablog, tiap pesanan bakal diantar oleh kurir dengan **sifat, kecepatan motor, dan jeda balas chat yang berbeda** karena mereka beneran lagi bawa motor di jalan:
 
 <table>
   <tr>
