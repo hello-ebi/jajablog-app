@@ -43,25 +43,25 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 <table>
   <tr>
     <td align="center" width="50%">
+    <b>Eksplorasi Resto Sekitar GPS</b><br />
       <img src="assets/screenshots/01-beranda-resto.jpg" alt="Beranda dan Resto Sekitar GPS" width="250" /><br />
-      <b>Eksplorasi Resto Sekitar GPS</b><br />
       <sub>Deteksi otomatis resto radius 1-15 km dari lokasimu</sub>
     </td>
     <td align="center" width="50%">
+    <b>Pilih Menu, Topping, &amp; Checkout</b><br />
       <img src="assets/screenshots/02-menu-checkout.jpg" alt="Pilih Menu Topping dan Checkout" width="250" /><br />
-      <b>Pilih Menu, Topping, &amp; Checkout</b><br />
       <sub>Hitung ongkir rute jalan asli pakai Jajablog Pay atau COD</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/03-live-tracking-peta.jpg" alt="Live Tracking Kurir di Peta Jalan Asli" width="250" /><br />
       <b>Pantau Posisi Kurir Real-Time &amp; Chat Dengan Kurir</b><br />
+      <img src="assets/screenshots/03-live-tracking-peta.jpg" alt="Live Tracking Kurir di Peta Jalan Asli" width="250" /><br />
       <sub>Kurir bergerak di jalur jalan raya asli sesuai laju motornya, dan bisa kamu chat</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/04-tabungan-rating.jpg" alt="Grafik Tabungan Anti Kalap dan Rating" width="250" /><br />
       <b>Catatan Tabungan &amp; Rating</b><br />
+      <img src="assets/screenshots/04-tabungan-rating.jpg" alt="Grafik Tabungan Anti Kalap dan Rating" width="250" /><br />
       <sub>Rekap uang yang batal keluar 6 bulan terakhir + rating bintang</sub>
     </td>
   </tr>
@@ -115,6 +115,9 @@ Bukan chat bot kaku yang jawabannya gitu-gitu aja. Di Jajablog, tiap pesanan bak
 5. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
 
 <div align="center">
+
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.1)
+
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
