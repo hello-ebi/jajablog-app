@@ -6,7 +6,7 @@
 
 [![GitHub Release](https://img.shields.io/github/v/release/hello-ebi/jajablog-app?style=flat-square)](https://github.com/hello-ebi/jajablog-app/releases)
 ![Platform](https://img.shields.io/badge/Android-8.0%2B%20(Oreo)-3DDC84?style=flat-square&logo=android&logoColor=white)
-![APK Size](https://img.shields.io/badge/APK%20Size-4.63%20MB-blue?style=flat-square)
+![APK Size](https://img.shields.io/badge/APK%20Size-6.48%20MB-blue?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Released-brightgreen?style=flat-square)
 ![Author](https://img.shields.io/badge/Author-helloebi-black?style=flat-square)
 <br>
@@ -35,8 +35,6 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
    Pembaruan otomatis di panel notifikasi HP mulai dari pesanan dikonfirmasi, dimasak restoran, diserahkan ke kurir, balasan chat driver, sampai pesanan tiba.
 5. **Statistik Penghematan 6 Bulan & Rating**
    Pantau total pengeluaran simulasi yang berhasil kamu tahan tiap bulan lewat grafik batang, lalu beri rating 1 sampai 5 bintang untuk restoran maupun driver setelah pesanan selesai.
-6. **Keamanan Akun & Privasi**
-   Pendaftaran, pemulihan sandi, dan pergantian email dilindungi verifikasi OTP 6 digit via email. Tersedia juga fitur Hapus Akun Permanen langsung dari halaman profil.
 
 <div align="center">
 
@@ -45,14 +43,14 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 </div>
 
 1. Klik tombol Download APK di bawah
-2. Unduh file `jajablog-app-v1.0.0.apk`.
+2. Unduh file `jajablog-app-v1.0.1.apk`.
 3. Buka file APK dari File Manager HP kamu.
 4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
-5. Ketuk **Install**, lalu buka aplikasi **Jajablog**.
+5. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.0)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.1)
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
