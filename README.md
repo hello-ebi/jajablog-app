@@ -108,7 +108,6 @@ Bukan chat bot kaku yang jawabannya gitu-gitu aja. Di Jajablog, tiap pesanan bak
 
 </div>
 
-<<<<<<< HEAD
 1. Klik tombol Download APK di bawah
 2. Unduh file `jajablog-app-v1.0.1.apk`.
 3. Buka file APK dari File Manager HP kamu.
@@ -116,18 +115,6 @@ Bukan chat bot kaku yang jawabannya gitu-gitu aja. Di Jajablog, tiap pesanan bak
 5. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
 
 <div align="center">
-
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.1)
-=======
-1. Klik tombol Download APK di bawah untuk mengunduh file `jajablog-app-v1.0.1.apk`.
-2. Buka file APK dari File Manager HP kamu.
-3. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
-4. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
-
-<div align="center">
-
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/download/v.1.0.1/jajablog-app-v.1.0.1.apk)
->>>>>>> 4ffde3309c788e48640bdaf6549090eacbf2a8ba
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
 
