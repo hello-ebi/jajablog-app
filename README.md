@@ -116,7 +116,7 @@ Di Jajablog, tiap pesanan bakal diantar oleh kurir dengan **sifat, kecepatan mot
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/tag/v1.0.1)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hello-ebi/jajablog-app/releases/download/v.1.0.1/jajablog-app-v.1.0.1.apk)
 
 
 *Catatan: Apabila sebelumnya pernah memasang versi lain dengan package name yang sama dan gagal menimpa, silakan uninstall versi lama terlebih dahulu sebelum memasang versi terbaru.*
