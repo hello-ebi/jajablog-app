@@ -42,11 +42,10 @@ Aplikasi Android simulasi pesan-antar makanan berbasis lokasi nyata yang bantu k
 
 </div>
 
-1. Klik tombol Download APK di bawah
-2. Unduh file `jajablog-app-v1.0.1.apk`.
-3. Buka file APK dari File Manager HP kamu.
-4. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
-5. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
+1. Klik tombol Download APK di bawah untuk mengunduh file `jajablog-app-v1.0.1.apk`.
+2. Buka file APK dari File Manager HP kamu.
+3. Jika muncul peringatan izin instalasi dari sumber tidak dikenal, pilih **Izinkan / Allow** untuk browser atau File Manager yang kamu pakai.
+4. Ketuk **Install**, lalu buka aplikasi **Jajablog** (jika sudah terpasang `v1.0.0`, APK ini bisa langsung diinstal menimpa versi lama).
 
 <div align="center">
 
